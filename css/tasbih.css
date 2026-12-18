@@ -369,6 +369,114 @@
             color: var(--text-primary);
         }
 
+        /* ===== Tasbih Details Section ===== */
+.tdetail-section {
+    --td-accent: var(--primary, #10b981);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+}
+
+.tdetail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.tdetail-card {
+    background: rgba(127, 127, 127, 0.08);
+    border: 1px solid rgba(127, 127, 127, 0.25);
+    border-radius: 18px;
+    padding: 24px;
+}
+
+.tdetail-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+}
+.tdetail-title i { color: var(--td-accent); }
+
+/* Expandable fazilat items */
+.tdetail-item {
+    border: 1px solid rgba(127, 127, 127, 0.25);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    transition: border-color 0.2s, background 0.2s;
+}
+.tdetail-item[open] {
+    border-color: var(--td-accent);
+    background: rgba(127, 127, 127, 0.06);
+}
+.tdetail-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.tdetail-item summary::-webkit-details-marker { display: none; }
+.tdetail-item summary::after {
+    content: "\f078"; /* chevron-down */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 0.75rem;
+    color: var(--td-accent);
+    transition: transform 0.2s;
+}
+.tdetail-item[open] summary::after { transform: rotate(180deg); }
+.tdetail-item p { margin: 12px 0 6px; line-height: 1.8; }
+.tdetail-item small { opacity: 0.7; font-size: 0.82rem; }
+
+/* Rules list */
+.tdetail-rules {
+    list-style: none;
+    counter-reset: rule;
+    padding: 0;
+    margin: 0;
+}
+.tdetail-rules li {
+    counter-increment: rule;
+    position: relative;
+    padding: 4px 0 14px 44px;
+    line-height: 1.7;
+}
+.tdetail-rules li::before {
+    content: counter(rule, bengali);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--td-accent);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: grid;
+    place-items: center;
+}
+
+.tdetail-note {
+    margin-top: 8px;
+    padding: 12px 14px;
+    border-left: 4px solid var(--td-accent);
+    background: rgba(127, 127, 127, 0.08);
+    border-radius: 8px;
+    font-size: 0.92rem;
+}
+.tdetail-note i { color: var(--td-accent); margin-right: 6px; }
+
+@media (max-width: 800px) {
+    .tdetail-grid { grid-template-columns: 1fr; }
+}
+
                      /* Overall Footer Container */
 .footer {
     background-color: #03140d;

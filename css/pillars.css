@@ -390,6 +390,67 @@
     border-radius: 50px;
 }
 
+/* Pillar Extra Buttons */
+.pillar-extra-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.pillar-extra-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 12px 25px;
+
+    background: var(--icon-bg-green);
+    color: var(--primary-accent);
+
+    border: 1px solid rgba(52, 179, 130, 0.25);
+    border-radius: 12px;
+
+    font-size: 0.95rem;
+    font-weight: 700;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.pillar-extra-btn:hover {
+    background: var(--primary-accent);
+    color: #ffffff; 
+}
+
+.pillar-extra-btn i {
+    font-size: 1rem;
+}
+
+/* Dark Theme */
+[data-theme="dark"] .pillar-extra-btn {
+    background: rgba(52, 179, 130, 0.12);
+    border-color: rgba(52, 179, 130, 0.25);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .pillar-extra-buttons {
+        gap: 10px;
+        margin-top: 22px;
+    }
+
+    .pillar-extra-btn {
+        flex: 1;
+        padding: 11px 15px;
+        font-size: 0.85rem;
+    }
+}
        /* Overall Footer Container */
 .footer {
     background-color: #03140d;

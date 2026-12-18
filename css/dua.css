@@ -292,7 +292,7 @@ html
 
         .reference {
             font-size: 0.82rem;
-            color: var(--primary-accent);
+            color: rgb(5, 123, 110);
             font-weight: 600;
             margin-top: 4px;
             text-align: end;
