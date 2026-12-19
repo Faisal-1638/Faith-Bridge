@@ -84,25 +84,21 @@ document.addEventListener('DOMContentLoaded', () => {
     const reminders = [
         {
             tag: "আজকের আয়াত",
-            icon: "fa-book-quran",
             text: "নিশ্চয়ই কষ্টের সাথেই স্বস্তি রয়েছে।",
             source: "সূরা আশ-শারহ, ৯৪:৬"
         },
         {
             tag: "আজকের হাদিস",
-            icon: "fa-scroll",
             text: "সকল কাজ নিয়তের উপর নির্ভরশীল।",
             source: "সহিহ বুখারি, ১"
         },
         {
             tag: "আজকের দোয়া",
-            icon: "fa-hands-praying",
             text: "রব্বি যিদনী ‘ইলমা — হে আমার প্রতিপালক, আমার জ্ঞান বৃদ্ধি করে দিন।",
             source: "সূরা ত্বহা, ২০:১১৪"
         },
         {
             tag: "স্মরণ করুন",
-            icon: "fa-star-and-crescent",
             text: "তোমাদের মধ্যে সর্বোত্তম সেই ব্যক্তি, যে কুরআন শেখে এবং শেখায়।",
             source: "সহিহ বুখারি, ৫০২৭"
         }
@@ -117,14 +113,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const n = reminders.length;
         let index = 0, timer = null, busy = false, busyTimer = null;
 
-        const bn = (num) => String(num).padStart(2, "0")
-            .replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
-
         function slideHTML(r, i) {
             return `
             <div class="reminder-slide">
                 <div class="reminder-left">
-                    <i class="fa-solid ${r.icon} reminder-icon"></i>
                     <span class="reminder-tag">${r.tag}</span>
                 </div>
                 <div class="reminder-body">
@@ -132,7 +124,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     <span class="reminder-source">${r.source}</span>
                 </div>
                 <div class="reminder-right">
-                    <div class="reminder-count">${bn(i + 1)} <small>/ ${bn(n)}</small></div>
                     <button class="reminder-next" type="button">পরবর্তী →</button>
                 </div>
             </div>`;

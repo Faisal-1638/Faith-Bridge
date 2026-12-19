@@ -427,20 +427,6 @@ nav {
     padding: 30px 34px;
 }
 
-.reminder-count {
-    font-size: 54px;
-    line-height: 1;
-    font-weight: 800;
-    color: #fff;
-    text-shadow: 0 0 28px rgba(52, 211, 153, .55);
-}
-.reminder-count small {
-    font-size: 20px;
-    font-weight: 600;
-    color: #6f9484;
-    text-shadow: none;
-}
-
 .reminder-next {
     border: 0;
     cursor: pointer;
@@ -500,10 +486,9 @@ nav {
         grid-column: 1 / -1;
         flex-direction: row;
         align-items: center;
-        justify-content: space-between;
+        justify-content: flex-end;
         padding: 0 28px 40px;
     }
-    .reminder-count { font-size: 38px; }
     .reminder-dots { left: 208px; }
 }
 
